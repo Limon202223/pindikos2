@@ -1,0 +1,40 @@
+# Build results
+bin/
+obj/
+.vs/
+.vscode/
+
+# Visual Studio files
+*.sln
+*.csproj.user
+*.suo
+*.user
+
+# Publish output
+publish/
+PublishProfiles/
+
+# Runtime files
+*.exe
+*.dll
+*.pdb
+*.log
+
+# User-specific files
+.DS_Store
+Thumbs.db
+
+# Dependencies
+packages/
+node_modules/
+
+# IDE
+.idea/
+*.swp
+*.swo
+*~
+
+# Temporary files
+*.tmp
+*.bak
+.temp/

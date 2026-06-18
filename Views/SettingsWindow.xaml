@@ -1,0 +1,65 @@
+<Window x:Class="PindikOS2.SettingsWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Ayarlar" Height="600" Width="700"
+        Background="#1E1E1E" Foreground="#FFFFFF">
+    
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="200"/>
+            <ColumnDefinition Width="*"/>
+        </Grid.ColumnDefinitions>
+        
+        <!-- Sol Menü -->
+        <StackPanel Grid.Column="0" Background="#2D2D2D" Margin="0,0,1,0">
+            <TextBlock Text="AYARLAR" FontSize="14" FontWeight="Bold" Padding="15,20,15,20" 
+                      BorderThickness="0,0,0,1" BorderBrush="#3E3E3E"/>
+            <Button Content="🎨 Görünüm" Background="#0078D4" Foreground="#FFFFFF" 
+                   Padding="15,15,15,15" BorderThickness="0" HorizontalAlignment="Stretch" 
+                   HorizontalContentAlignment="Left" Click="Appearance_Click"/>
+            <Button Content="🔊 Ses" Background="Transparent" Foreground="#FFFFFF" 
+                   Padding="15,15,15,15" BorderThickness="0" HorizontalAlignment="Stretch" 
+                   HorizontalContentAlignment="Left" Click="Sound_Click"/>
+            <Button Content="🎮 Sistem" Background="Transparent" Foreground="#FFFFFF" 
+                   Padding="15,15,15,15" BorderThickness="0" HorizontalAlignment="Stretch" 
+                   HorizontalContentAlignment="Left" Click="System_Click"/>
+            <Button Content="📱 Hakkında" Background="Transparent" Foreground="#FFFFFF" 
+                   Padding="15,15,15,15" BorderThickness="0" HorizontalAlignment="Stretch" 
+                   HorizontalContentAlignment="Left" Click="About_Click"/>
+        </StackPanel>
+        
+        <!-- Sağ İçerik -->
+        <ScrollViewer Grid.Column="1">
+            <StackPanel x:Name="ContentPanel" Padding="30">
+                <!-- Görünüm Ayarları (varsayılan) -->
+                <TextBlock Text="Görünüm" FontSize="20" FontWeight="Bold" Margin="0,0,0,20"/>
+                
+                <TextBlock Text="Tema" FontSize="14" FontWeight="Bold" Foreground="#0078D4" Margin="0,0,0,10"/>
+                <ComboBox Background="#2D2D2D" Foreground="#FFFFFF" Padding="10" Margin="0,0,0,20">
+                    <ComboBoxItem Content="Koyu (Varsayılan)" IsSelected="True"/>
+                    <ComboBoxItem Content="Açık"/>
+                    <ComboBoxItem Content="Otomatik"/>
+                </ComboBox>
+                
+                <TextBlock Text="Vurgu Rengi" FontSize="14" FontWeight="Bold" Foreground="#0078D4" Margin="0,0,0,10"/>
+                <StackPanel Orientation="Horizontal" Margin="0,0,0,20">
+                    <Border Width="40" Height="40" Background="#0078D4" CornerRadius="4" Margin="0,0,10,0"/>
+                    <Border Width="40" Height="40" Background="#107C10" CornerRadius="4" Margin="0,0,10,0"/>
+                    <Border Width="40" Height="40" Background="#FFB900" CornerRadius="4" Margin="0,0,10,0"/>
+                    <Border Width="40" Height="40" Background="#E81B23" CornerRadius="4" Margin="0,0,10,0"/>
+                </StackPanel>
+                
+                <TextBlock Text="Sistem Bilgisi" FontSize="14" FontWeight="Bold" Foreground="#0078D4" Margin="0,20,0,10"/>
+                <TextBlock Text="İşletim Sistemi: PındıkOS 2.0.0" Foreground="#FFFFFF" Margin="0,0,0,5"/>
+                <TextBlock Text="Sürüm: Beta 1" Foreground="#FFFFFF" Margin="0,0,0,5"/>
+                <TextBlock Text="Derlenmiş: 2024" Foreground="#FFFFFF" Margin="0,0,0,5"/>
+                <TextBlock Text="Geliştirici: Limon202223" Foreground="#FFFFFF" Margin="0,0,0,20"/>
+                
+                <Button Content="🔄 Güncelleri Kontrol Et" Background="#0078D4" Foreground="#FFFFFF" 
+                       Padding="15,10,15,10" Margin="0,0,0,10"/>
+                <Button Content="✔️ Tamam" Background="#2D2D2D" Foreground="#FFFFFF" 
+                       Padding="15,10,15,10"/>
+            </StackPanel>
+        </ScrollViewer>
+    </Grid>
+</Window>
